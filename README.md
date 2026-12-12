@@ -1,3 +1,80 @@
+⚠️ **ACHTUNG! / ATTENTION! / ATTENTION !** ⚠️
+
+🇩🇪 **Deutsch:**
+Bitte entpackt zuerst die heruntergeladene ZIP-Datei und lest unbedingt die darin enthaltene Datei „00_ZUERST_LESEN…“, bevor ihr mit der Installation fortfahrt!
+
+**WICHTIG:** Legt NICHT den kompletten Ordner `CustomDecals_Komplett` in euer Mod-Verzeichnis!
+
+In den Mod-Ordner gehört ausschließlich die darin enthaltene Datei:
+
+`FS25_Custom_Decals.zip`
+
+🇬🇧 **English:**
+Please unzip the downloaded ZIP file first and make sure to read the file "00_ZUERST_LESEN…" inside before you continue with the installation!
+
+**IMPORTANT:** Do NOT put the whole `CustomDecals_Komplett` folder into your mods folder!
+
+Only this file inside belongs into the mods folder:
+
+`FS25_Custom_Decals.zip`
+
+🇫🇷 **Français :**
+Décompressez d'abord le fichier ZIP téléchargé et lisez impérativement le fichier « 00_ZUERST_LESEN… » qu'il contient avant de poursuivre l'installation !
+
+**IMPORTANT :** Ne placez PAS le dossier complet `CustomDecals_Komplett` dans votre dossier mods !
+
+Seul ce fichier qu'il contient va dans le dossier mods :
+
+`FS25_Custom_Decals.zip`
+
+---
+
+🇩🇪 **Custom Decals – Eigene Logos & Bilder**
+Eigene Firmenlogos, Schriftzüge und Grafiken auf Hallen, Toren, Silos und Böden – im Multiplayer für alle sichtbar, ohne dass Mitspieler Bilder von Hand installieren müssen.
+
+- Im Baumenü unter Dekorationen „Custom Decal“ kaufen, mit Links-Alt + N den Editor öffnen.
+- „An Wandstelle setzen“: auf die Wand schauen, Links-Alt + N – das Bild liegt bündig auf Wand, Tor, Silo oder Boden.
+- Breite und Höhe (wahlweise im Seitenverhältnis), Position, Abstand, Drehung, Neigung, Kippen in 0,1°-Schritten.
+- Rahmen in 8 Farben mit einstellbarer Breite, Beleuchtung nachts mit einstellbarer Helligkeit.
+- Editor-Ansicht per Tab: Normal, Durchsichtig, Kompakt.
+- Eigene Bilder: PNG in den Packer legen, „Mod_erstellen.bat“ starten – der Packer baut den Mod mit euren Bildern (BC7, Mipmaps, Transparenz).
+- Rechte: Hofbesitzer bearbeiten eigene Decals, Admins alle; Grenzen einstellbar; Multiplayer und Dedicated Server.
+- Enthält ein Beispielbild (Beispiel Logo / Example Logo / Logo d'exemple).
+
+🇬🇧 **Custom Decals – Own logos & images**
+Your own company logos, lettering and graphics on halls, gates, silos and floors – visible to everyone in multiplayer, without other players installing images by hand.
+
+- Buy "Custom Decal" in the construction menu under decoration, open the editor with Left Alt + N.
+- "Place on wall spot": look at the wall, Left Alt + N – the image sits flush on wall, gate, silo or floor.
+- Width and height (optionally keeping the aspect ratio), position, distance, turn, slant, tilt in 0.1° steps.
+- Frame in 8 colours with adjustable width, lighting at night with adjustable brightness.
+- Editor view via Tab: normal, see-through, compact.
+- Own images: put PNGs into the packer, run "Mod_erstellen.bat" – the packer builds the mod with your images (BC7, mipmaps, transparency).
+- Permissions: farm owners edit their own decals, admins all; adjustable limits; multiplayer and dedicated server.
+- Contains an example image (Beispiel Logo / Example Logo / Logo d'exemple).
+
+🇫🇷 **Custom Decals – Logos & images perso**
+Vos propres logos d'entreprise, inscriptions et graphiques sur les hangars, portails, silos et sols – visibles par tous en multijoueur, sans que les autres joueurs installent des images à la main.
+
+- Acheter « Custom Decal » dans le menu de construction, rubrique décoration, ouvrir l'éditeur avec Alt gauche + N.
+- « Placer sur le mur » : regarder le mur, Alt gauche + N – l'image se pose à plat sur le mur, le portail, le silo ou le sol.
+- Largeur et hauteur (avec ou sans proportions), position, distance, rotation, inclinaison, bascule par pas de 0,1°.
+- Cadre en 8 couleurs à largeur réglable, éclairage la nuit à luminosité réglable.
+- Affichage de l'éditeur via Tab : normal, transparent, compact.
+- Images perso : mettre les PNG dans le Packer, lancer « Mod_erstellen.bat » – le Packer construit le mod avec vos images (BC7, mipmaps, transparence).
+- Droits : les propriétaires modifient leurs propres decals, les admins tous ; limites réglables ; multijoueur et serveur dédié.
+- Contient une image d'exemple (Beispiel Logo / Example Logo / Logo d'exemple).
+
+---
+
+**Rechtlicher Hinweis / Legal notice / Mention légale:**
+🇩🇪 Für die mit dem Packer eingebauten Bilder sind allein die Nutzer bzw. Serverbetreiber verantwortlich (Rechte an Bildern, Logos und Marken). Der Autor übernimmt dafür keine Verantwortung oder Haftung; die gesetzliche Haftung für Vorsatz und grobe Fahrlässigkeit bleibt unberührt.
+🇬🇧 Users or server operators are solely responsible for the images built in with the packer (rights to images, logos and trademarks). The author accepts no responsibility or liability for them; statutory liability for intent and gross negligence remains unaffected.
+🇫🇷 Les utilisateurs ou exploitants de serveurs sont seuls responsables des images intégrées avec le Packer (droits sur les images, logos et marques). L'auteur décline toute responsabilité à leur égard ; la responsabilité légale en cas de faute intentionnelle ou de négligence grave reste inchangée.
+
+Autor / Author / Auteur: Lars Maier
+
+-----------------------------------------------------------------------------------------------------------------------------------------
 # FS25 Custom Decals
 
 ## 🇩🇪 Deutsch
